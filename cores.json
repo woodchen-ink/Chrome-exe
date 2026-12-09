@@ -13,12 +13,12 @@
     {
       "id": "chrome-stable",
       "name": "Chrome",
-      "version": "158.0.8127.108",
+      "version": "159.0.8154.59",
       "kind": "chrome",
-      "release": "158.0.8127.108",
+      "release": "159.0.8154.59",
       "description": "Google Chrome 稳定版（官方安装包重新打包，每日自动同步），TLS 完全真实；不支持指纹开关，时区通过 CDP 注入",
-      "downloadUrl": "https://github.com/woodchen-ink/Chrome-exe/releases/download/158.0.8127.108/Chrome-bin.zip",
-      "sha256": "47adb4102fab13bdc641b24983b4ce971cef98209283258f4af1baaf29bc92b6"
+      "downloadUrl": "https://github.com/woodchen-ink/Chrome-exe/releases/download/159.0.8154.59/Chrome-bin.zip",
+      "sha256": "dcae7d4a000627492d9f74ccefa9a659e586ec9ee14b02c8b44621520a1f4d57"
     }
   ]
 }
